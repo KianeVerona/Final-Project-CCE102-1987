@@ -1,6 +1,7 @@
 package com.mycompany.point.of.sale;
 
 import javax.swing.JOptionPane;
+import java.util.Arrays;
 
 public class PointOfSale {
     
