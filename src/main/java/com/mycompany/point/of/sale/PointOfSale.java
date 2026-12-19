@@ -10,6 +10,7 @@ public class PointOfSale {
     static double[] prices = {15.00, 18.00, 55.00, 28.50, 8.50, 210.00};
     
     public static void main(String[] args) {
+        while (true) {
         int[] qty = new int[names.length];
         double total = 0;
 
@@ -69,8 +70,19 @@ public class PointOfSale {
                  + "Payment:  " + money(payment) + "\n"
                  + "Change:   " + money(change);
         JOptionPane.showMessageDialog(null, receipt, "Receipt", JOptionPane.PLAIN_MESSAGE);
-    }
+        int again = JOptionPane.showConfirmDialog(
+            null, 
+            "Would u like to proceed to another transaction.",
+            "new transaction",
+            JOptionPane.YES_NO_OPTION
+        );
 
+            if (again != JOptionPane.YES_OPTION) {
+                JOptionPane.showMessageDialog(null, "Thank you for using our POS system");
+                break;
+            } 
+    }
+    }
     static int readInt(double total, String product) {
         String message;
         if (product == null) {
